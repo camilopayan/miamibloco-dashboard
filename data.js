@@ -1,8 +1,8 @@
 window.DASHBOARD_DATA = {
   "campaign": {
     "goalCents": 2500000,
-    "raisedCents": 2602600,
-    "snapshot": "2026-11-20",
+    "raisedCents": 2605100,
+    "snapshot": "2026-12-17",
     "sourceUrl": "https://www.givemiamiday.org/organization/Miamibloco"
   },
   "fundraisers": [
